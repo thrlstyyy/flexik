@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox przykłady</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f5f5f5;
+    }
+
+    h2 {
+      margin-top: 40px;
+      color: #333;
+      border-bottom: 2px solid #ddd;
+    }
+
+    .container {
+      display: flex;
+      border: 2px solid #333;
+      background: white;
+      height: 150px;
+      margin: 10px 0 30px;
+      padding: 5px;
+    }
+
+    .box {
+      background: coral;
+      color: white;
+      font-weight: bold;
+      font-size: 24px;
+      text-align: center;
+      width: 60px;
+      height: 60px;
+      line-height: 60px;
+      margin: 5px;
+    }
+    .row         { flex-direction: row; }          
+    .row-reverse { flex-direction: row-reverse; }
+    .column      { flex-direction: column; }
+    .column-reverse { flex-direction: column-reverse; }
+    .nowrap       { flex-wrap: nowrap; }            
+    .wrap         { flex-wrap: wrap; }
+    .wrap-reverse { flex-wrap: wrap-reverse; }
+    .center        { justify-content: center; }
+    .flex-start    { justify-content: flex-start; } 
+    .flex-end      { justify-content: flex-end; }
+    .space-around  { justify-content: space-around; }
+    .space-between { justify-content: space-between; }
+    .space-evenly  { justify-content: space-evenly; }
+    .items-center   { align-items: center; }
+    .items-start    { align-items: flex-start; }
+    .items-end      { align-items: flex-end; }
+    .items-stretch  { align-items: stretch; }       
+    .items-baseline { align-items: baseline; }
+    .items-normal   { align-items: normal; }
+    .content-center   { align-content: center; }
+    .content-stretch  { align-content: stretch; }   
+    .content-start    { align-content: flex-start; }
+    .content-end      { align-content: flex-end; }
+    .content-around   { align-content: space-around; }
+    .content-between  { align-content: space-between; }
+    .content-evenly   { align-content: space-evenly; }
+  </style>
+</head>
+<body>
+  <h1> Flexbox-przykłady właściwości</h1>
+  <h2>1 flex-direction, row - domyślny </h2>
+  <div class="container row"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <div class="container row-reverse"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <div class="container column"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <div class="container column-reverse"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <h2>2 flex-wrap, nowrap - domyślny</h2>
+  <div class="container nowrap" style="width: 200px;">
+    <div class="box">1</div><div class="box">2</div><div class="box">3</div><div class="box">4</div>
+  </div>
+  <div class="container wrap" style="width: 200px;">
+    <div class="box">1</div><div class="box">2</div><div class="box">3</div><div class="box">4</div>
+  </div>
+  <div class="container wrap-reverse" style="width: 200px;">
+    <div class="box">1</div><div class="box">2</div><div class="box">3</div><div class="box">4</div>
+  </div>
+  <h2>3 justify-content, flex-start - domyślny</h2>
+  <div class="container center"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <div class="container flex-start"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <div class="container flex-end"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <div class="container space-around"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <div class="container space-between"><div class="box">1</div><div class="box">2</div><div class="box">3</div></div>
+  <div class="container space-evenly"><div class="box">1</div><div class="box">2</div><div class="box">3</div>
+</div>
+  <h2>4 align-items, stretch - domyślny</h2>
+  <div class="container items-center"><div class="box">1</div><div class="box" style="height:100px;">2</div><div class="box">3</div></div>
+  <div class="container items-start"><div class="box">1</div><div class="box" style="height:100px;">2</div><div class="box">3</div></div>
+  <div class="container items-end"><div class="box">1</div><div class="box" style="height:100px;">2</div><div class="box">3</div></div>
+  <div class="container items-stretch"><div class="box" style="height:auto;">1</div><div class="box" style="height:auto;">2</div><div class="box" style="height:auto;">3</div></div>
+  <h2>5 align-content, stretch - domyślny</h2>
+  <div class="container wrap content-center" style="flex-wrap: wrap; height: 250px;">
+    <div class="box">1</div><div class="box">2</div><div class="box">3</div>
+    <div class="box">4</div><div class="box">5</div><div class="box">6</div>
+  </div>
+  <div class="container wrap content-between" style="flex-wrap: wrap; height: 250px;">
+    <div class="box">1</div><div class="box">2</div><div class="box">3</div>
+    <div class="box">4</div><div class="box">5</div><div class="box">6</div>
+  </div>
+  <div class="container wrap content-evenly" style="flex-wrap: wrap; height: 250px;">
+    <div class="box">1</div><div class="box">2</div><div class="box">3</div>
+    <div class="box">4</div><div class="box">5</div><div class="box">6</div>
+  </div>
+</body>
+</html>
